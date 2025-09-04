@@ -6,9 +6,32 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "divine-sun-c376",
 	"main": "src/index.ts",
+	"account_id": "2adae97a1a43673cccfd751f5c705ea2",
 	"compatibility_date": "2025-09-04",
 	"observability": {
 		"enabled": true
+	},
+	"kv_namespaces": [
+		{
+			"binding": "my_cool_namespace",
+			"id": "9300bb22d9c74ba2a8d1f586157bb7d1"
+		}
+	],
+	"env": {
+		"production": {
+			"routes": [
+				{
+					"custom_domain": true,
+					"pattern": "https://production-d2c-test.honeygrid.ai",
+				}
+			],
+			"kv_namespaces": [
+				{
+					"binding": "my_cool_namespace",
+					"id": "9300bb22d9c74ba2a8d1f586157bb7d1"
+				}
+			]
+		}
 	}
 	/**
 	 * Smart Placement
