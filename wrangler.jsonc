@@ -6,7 +6,6 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "divine-sun-c376",
 	"main": "src/index.ts",
-	"account_id": "2adae97a1a43673cccfd751f5c705ea2",
 	"compatibility_date": "2025-09-04",
 	"observability": {
 		"enabled": true
@@ -22,7 +21,7 @@
 			"routes": [
 				{
 					"custom_domain": true,
-					"pattern": "https://production-d2c-test.honeygrid.ai",
+					"pattern": "production-d2c-test.honeygrid.io",
 				}
 			],
 			"kv_namespaces": [
